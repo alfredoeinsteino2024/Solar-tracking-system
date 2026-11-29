@@ -22,7 +22,7 @@ A single-axis solar tracker built on an Arduino Nano. Two light-dependent resist
 | LDR (photoresistor) | 2 | |
 | Fixed resistor | 2 | One per LDR for the voltage divider (10 kΩ is a common choice) |
 | Hobby servo (e.g. SG90 / MG90S) | 1 | |
-| Jumper wires, breadboard | n/a | |
+| Jumper wires, breadboard | 1 | |
 
 ## Wiring
 
